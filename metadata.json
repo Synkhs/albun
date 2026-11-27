@@ -1,0 +1,6 @@
+{
+  "name": "Álbum Libro",
+  "description": "Álbum de fotos físico en 3D con efecto realista de pasar página, editor no destructivo, exportación a PDF, copia en Google Drive y compartición.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

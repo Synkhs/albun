@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group
+        android:pivotX="256"
+        android:pivotY="273"
+        android:scaleX="0.76"
+        android:scaleY="0.76"
+        android:translateY="-17">
+
+        <!-- Tapa del libro (dorado) -->
+        <path android:pathData="M86,142 L86,392 C150,364 212,364 256,396 C300,364 362,364 426,392 L426,142 C362,118 300,118 256,148 C212,118 150,118 86,142 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="86"
+                    android:startY="118"
+                    android:endX="426"
+                    android:endY="396">
+                    <item android:offset="0.0" android:color="#FFF5D98E" />
+                    <item android:offset="1.0" android:color="#FFB3843A" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Página izquierda -->
+        <path android:pathData="M256,152 C212,128 152,128 104,150 L104,374 C152,352 212,352 256,378 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="104"
+                    android:startY="128"
+                    android:endX="256"
+                    android:endY="378">
+                    <item android:offset="0.0" android:color="#FFFCF5E3" />
+                    <item android:offset="1.0" android:color="#FFE9D9B4" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Página derecha -->
+        <path android:pathData="M256,152 C300,128 360,128 408,150 L408,374 C360,352 300,352 256,378 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="256"
+                    android:startY="128"
+                    android:endX="408"
+                    android:endY="378">
+                    <item android:offset="0.0" android:color="#FFFCF5E3" />
+                    <item android:offset="1.0" android:color="#FFE9D9B4" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Pliegue central -->
+        <path
+            android:pathData="M256,152 L256,378"
+            android:strokeColor="#FFBFA877"
+            android:strokeWidth="3" />
+
+        <!-- Foto derecha -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M296,200 L368,200 A6,6 0 0 1 374,206 L374,294 A6,6 0 0 1 368,300 L296,300 A6,6 0 0 1 290,294 L290,206 A6,6 0 0 1 296,200 Z" />
+        <group>
+            <clip-path android:pathData="M302,208 L362,208 A4,4 0 0 1 366,212 L366,288 A4,4 0 0 1 362,292 L302,292 A4,4 0 0 1 298,288 L298,212 A4,4 0 0 1 302,208 Z" />
+            <path android:pathData="M298,208 L366,208 L366,292 L298,292 Z">
+                <aapt:attr name="android:fillColor">
+                    <gradient
+                        android:type="linear"
+                        android:startX="298"
+                        android:startY="208"
+                        android:endX="298"
+                        android:endY="292">
+                        <item android:offset="0.0" android:color="#FFF6C978" />
+                        <item android:offset="1.0" android:color="#FFE98A5B" />
+                    </gradient>
+                </aapt:attr>
+            </path>
+            <path
+                android:fillColor="#FFFFF3C4"
+                android:pathData="M347,224 A9,9 0 1 1 346.99,224 Z" />
+            <path
+                android:fillColor="#FF5B2A2A"
+                android:pathData="M298,292 L322,248 L340,274 L352,256 L366,292 Z" />
+        </group>
+
+        <!-- Foto izquierda -->
+        <group
+            android:pivotX="182"
+            android:pivotY="235"
+            android:rotation="-3">
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M142,196 L222,196 A6,6 0 0 1 228,202 L228,268 A6,6 0 0 1 222,274 L142,274 A6,6 0 0 1 136,268 L136,202 A6,6 0 0 1 142,196 Z" />
+            <group>
+                <clip-path android:pathData="M148,204 L216,204 A4,4 0 0 1 220,208 L220,262 A4,4 0 0 1 216,266 L148,266 A4,4 0 0 1 144,262 L144,208 A4,4 0 0 1 148,204 Z" />
+                <path
+                    android:fillColor="#FF9FC3D1"
+                    android:pathData="M144,204 L220,204 L220,266 L144,266 Z" />
+                <path
+                    android:fillColor="#FF3F6B5A"
+                    android:pathData="M144,266 L170,230 L188,250 L202,236 L220,266 Z" />
+                <path
+                    android:fillColor="#FFFFF3C4"
+                    android:pathData="M164,213 A7,7 0 1 1 163.99,213 Z" />
+            </group>
+        </group>
+
+        <!-- Líneas de texto -->
+        <path
+            android:fillColor="#FFCDB98A"
+            android:pathData="M144,292 L212,292 A4,4 0 0 1 216,296 A4,4 0 0 1 212,300 L144,300 A4,4 0 0 1 140,296 A4,4 0 0 1 144,292 Z" />
+        <path
+            android:fillColor="#FFCDB98A"
+            android:pathData="M144,312 L188,312 A4,4 0 0 1 192,316 A4,4 0 0 1 188,320 L144,320 A4,4 0 0 1 140,316 A4,4 0 0 1 144,312 Z" />
+        <path
+            android:fillColor="#FFCDB98A"
+            android:pathData="M300,312 L360,312 A4,4 0 0 1 364,316 A4,4 0 0 1 360,320 L300,320 A4,4 0 0 1 296,316 A4,4 0 0 1 300,312 Z" />
+
+        <!-- Marcapáginas -->
+        <path
+            android:fillColor="#FFD4553F"
+            android:pathData="M238,374 L238,428 L256,412 L274,428 L274,378 Z" />
+    </group>
+</vector>

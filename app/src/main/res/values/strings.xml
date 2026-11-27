@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Álbum Libro</string>
+    <string name="google_web_client_id_missing">Configura GOOGLE_WEB_CLIENT_ID en el panel de Secretos para iniciar sesión con Google.</string>
+</resources>
